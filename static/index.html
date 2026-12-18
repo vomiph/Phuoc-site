@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Võ Minh Phước · Quantum computing researcher</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Personal site of Võ Minh Phước, Theoretical Physics graduate and quantum computing researcher.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Be+Vietnam+Pro:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<!-- ===== HERO ===== -->
+<header class="hero">
+  <canvas id="wave" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a href="#about">About</a><a href="#education">Education</a><a href="#achievements">Achievements</a>
+      <a href="#research">Research</a><a href="#links">Links</a><a href="#ask">Ask about quantum</a>
+    </nav>
+    <h1>Võ Minh Phước</h1>
+    <p class="sub">Theoretical Physics graduate working on quantum algorithms for molecular systems.</p>
+    <a class="btn" href="#ask">Ask a quantum question</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- ===== PROFILE ===== -->
+  <section id="about"><div class="grid"><h2>Profile</h2>
+    <div class="about">
+      <p>I’m a Theoretical Physics graduate and quantum computing researcher based in Ho Chi Minh City, Vietnam. My work focuses on variational quantum algorithms that simulate molecules on near-term quantum hardware.</p>
+      <!-- <p>I also explain quantum physics to a general audience on my TikTok channel, Vạch Fact Tìm Fun, through short videos and illustrated posts.</p> -->
+    </div>
+  </div></section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education"><div class="grid"><h2>Education</h2>
+    <ul class="tl">
+      <li><b>B.Sc. in Theoretical Physics, 2026</b><span>Faculty of Physics and Engineering Physics, University of Science, VNU-HCM</span></li>
+      <!-- <li><b>NUS Science Summer Institute 2026</b><span>Admitted to the Physics thematic track, National University of Singapore</span></li> -->
+    </ul>
+  </div></section>
+
+  <!-- ===== ACHIEVEMENTS (copy a <div> to add one) ===== -->
+  <section id="achievements"><h2>Achievements</h2>
+    <div class="ach">
+      <div><h3>Vallet Scholarship, 2024</h3><p>Awarded the Vallet Scholarship for students in 2024.</p></div>
+      <div><h3>Sinh viên 5 Tốt</h3><p>Held the “Five Good Student” title for 3 consecutive years.</p></div>
+      <div><h3>Academic scholarship</h3><p>Received the university’s study encouragement scholarship for 6 consecutive semesters.</p></div>
+      <!-- <div><h3>Research poster, July 2026</h3><p>Presented improvements to ADAPT-VQE for molecular electronic structure.</p></div> -->
+    </div>
+  </section>
+
+  <!-- ===== RESEARCH ===== -->
+  <section id="research"><h2>Research</h2>
+    <div class="thesis">
+      <p><b>Undergraduate thesis:</b> Improvement of Adaptive Derivative-Assembled Pseudo-Trotter Variational Quantum Eigensolver for molecular electronic structures.</p>
+      <p>Supervised by Dr. Tran Nguyen Lan. The work combines ADAPT-VQE and operator pruning to shorten circuits for noisy quantum devices.</p>
+      <div class="tags"><span>ADAPT-VQE</span><span>Natural orbitals</span><span>Downfolding</span><span>Quantum chemistry</span><span>Qiskit</span><span>PySCF</span></div>
+    </div>
+  </section>
+
+  <!-- ===== LINKS (replace the URLs) ===== -->
+  <section id="links"><h2>Links</h2>
+    <div class="links">
+      <a href="https://www.tiktok.com/">TikTok · Vạch Fact Tìm Fun</a>
+      <a href="https://github.com/">GitHub</a>
+      <a href="https://www.linkedin.com/">LinkedIn</a>
+    </div>
+  </section>
+
+  <!-- ===== CHATBOX (logic in chat.js, server in app.py) ===== -->
+  <section id="ask" class="last"><h2>Ask about quantum</h2>
+    <div class="chat">
+      <div id="log" role="log" aria-live="polite">
+        <div class="m a">Hi, I can answer questions about quantum physics, quantum computing and recent quantum news. What would you like to know?</div>
+      </div>
+      <div class="chips" id="chips"></div>
+      <form class="bar" id="f">
+        <input id="q" type="text" placeholder="Ask anything about quantum…" aria-label="Your question" autocomplete="off" maxlength="500">
+        <button id="send" type="submit">Ask</button>
+      </form>
+    </div>
+    <p class="note">Answers are written by Claude and may contain mistakes. Check important facts against primary sources.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">© Võ Minh Phước · Ho Chi Minh City</div></footer>
+
+<script src="/static/wave.js"></script>
+<script src="/static/chat.js"></script>
+</body>
+</html>
