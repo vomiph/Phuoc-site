@@ -37,6 +37,7 @@ h2{font:600 clamp(26px,4vw,36px)/1.15 Fraunces,Georgia,serif;margin:0 0 24px}
 .ach{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .ach div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px}
 .ach h3{margin:0 0 6px;font-size:16px}.ach p{margin:0;color:var(--muted);font-size:15px}
+.ach p + p{margin-top:8px}
 .thesis{background:var(--soft);border-radius:14px;padding:26px}
 .thesis p{margin:0 0 10px;max-width:70ch}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
