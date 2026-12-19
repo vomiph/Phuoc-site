@@ -10,7 +10,7 @@ from flask import Flask, jsonify, request, send_from_directory
 
 load_dotenv()
 
-app = Flask(__name__, static_folder="static", static_url_path="/static")
+app = Flask(__name__, static_folder="static", static_url_path="")
 client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY from the environment
 
 MODEL = os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5")
